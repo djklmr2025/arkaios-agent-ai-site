@@ -1,0 +1,15 @@
+{
+  "name": "ArkAIOS Agent AI",
+  "short_name": "ArkAIOS",
+  "start_url": "arkaios-integrated.html",
+  "display": "standalone",
+  "background_color": "#0b0b0d",
+  "theme_color": "#00ffc8",
+  "icons": [
+    {
+      "src": "amerio-icon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
